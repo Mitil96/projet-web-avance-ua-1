@@ -34,7 +34,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Réseaux - gap-2 pour des boutons plus proches */}
+          {/* Réseaux */}
           <div className="space-y-3">
             <h4 className="text-[10px] font-bold text-blue-400 uppercase tracking-widest">Suivez-nous</h4>
             <div className="flex flex-wrap gap-2">

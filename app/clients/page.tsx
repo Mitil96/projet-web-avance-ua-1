@@ -8,6 +8,7 @@ export default function PageClients() {
   useEffect(() => {
     document.title = "Clients | Médic";
   })
+  
   const [estConnecte, setEstConnecte] = useState(false);
   const [identifiants, setIdentifiants] = useState({ utilisateur: "", motDePasse: "" });
   const [erreur, setErreur] = useState(false);
@@ -141,7 +142,7 @@ export default function PageClients() {
                           </div>
                         </div>
 
-                        {/* Statut épuré */}
+                        {/* Statut */}
                         <div className="flex items-center gap-3">
                           <span className="text-xs font-medium text-slate-500">{client.statut}</span>
                         </div>

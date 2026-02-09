@@ -16,7 +16,6 @@ export default function PageAccueil() {
       <main className="flex-1 flex flex-col min-w-0">
         <Header />
         
-        {/* Section Hero - Fond plus doux */}
         <section className="flex-1 px-8 py-20 flex flex-col items-center justify-center text-center">
           <div className="max-w-3xl mx-auto">
             <h1 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight leading-[1.1]">
@@ -28,7 +27,6 @@ export default function PageAccueil() {
             </p>
           </div>
 
-          {/* Cartes de présentation - Style Minimaliste */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-24 max-w-5xl w-full px-4">
             {[
               { titre: "Calculs", description: "Moteur de calcul simple" },
