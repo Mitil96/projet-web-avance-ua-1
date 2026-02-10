@@ -4,7 +4,7 @@ export default function Sidebar() {
   const pages = [
     { nom: "Accueil", lien: "/" },
     { nom: "Calculs", lien: "/calculs" },
-    { nom: "Liste Clients", lien: "/clients" },
+    { nom: "Clients", lien: "/clients" },
   ];
 
   return (
